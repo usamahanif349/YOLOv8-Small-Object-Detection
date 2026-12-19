@@ -1,0 +1,18 @@
+# Reconstructed explicit training arguments, not original args.yaml
+model: yolov8n.pt
+data: /content/VisDrone_Subset/data.yaml
+epochs: 10
+imgsz: 640
+batch: 16
+optimizer: AdamW
+lr0: 0.001
+device: 0
+seed: 42
+deterministic: true
+workers: 2
+patience: 10
+plots: true
+save: true
+project: /content/CV_Assignment_2
+name: YOLOv8n_Finetuned
+exist_ok: true

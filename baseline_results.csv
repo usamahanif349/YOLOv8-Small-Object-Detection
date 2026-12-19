@@ -1,0 +1,2 @@
+Model,Precision,Recall,mAP@0.5,mAP@0.5:0.95,mAP_small,Inference Time (ms),FPS
+Baseline YOLOv8n,0.6542,0.0657,0.054,0.03,0.0074,6.5815,151.94
