@@ -1,4 +1,4 @@
-path: /content/VisDrone_Subset
+path: /content/VisDrone_Improved
 train: images/train
 val: images/val
 test: images/test
